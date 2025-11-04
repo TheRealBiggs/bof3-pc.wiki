@@ -19,7 +19,7 @@ _Type_ is a value between 0 and 3 and tells the client what type of data is cont
 The types of data that these values represent are as follows:
 
 * 0 = _Unknown_
-* 1 = _Unknown_ (possible sprite image data)
+* 1 = _Unknown_ (possibly sprite image data)
 * 2 = Audio data
 * 3 = Image data (possibly for textures)
 
