@@ -42,7 +42,7 @@ Following that is the audio lookup table, which consists of 64 lookup entries. T
 | uint | Offset |
 | uint | Size |
 
-_Offset_ is the position of the audio data relative to the start of the Audio Data entry type. The first WAV file will always be located at offset 896, as this is the size of the voice and lookup arrays combined.
+_Offset_ is the position of the audio data relative to the start of the Audio Data entry type. The first WAV file will always be located at relative offset 896, as this is the size of the voice and lookup arrays combined.
 
 _Size_ is the size of the audio data in bytes.
 
